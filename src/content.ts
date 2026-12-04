@@ -282,6 +282,15 @@ export const cities: City[] = [
         ],
     },
     {
+        id: "virden",
+        name: "Virden",
+        country: "United States",
+        photos: [
+            // Edit `date` (YYYY-MM-DD) and `caption` below; add more photos as new lines.
+            { id: "virden-1", src: "/photography/virden/IMG_5508.webp", date: "2026-11-07", caption: "Retreat" },
+        ],
+    },
+    {
         id: "egypt",
         name: "Black Desert",
         country: "Egypt",
