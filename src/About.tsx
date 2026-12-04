@@ -11,7 +11,7 @@ export default function About() {
     ];
 
     const nowItems = [
-        { role: "Data Engineer Intern", org: "Dow" },
+        { role: "Machine Learning Engineer Intern", org: "Shopify" },
         { role: "AI Research Assistant", org: "ASTRAL Lab · UIUC" },
         { role: "Chief Technology Officer", org: "CUBE Consulting" },
     ];

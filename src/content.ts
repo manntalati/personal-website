@@ -56,9 +56,11 @@ export const experiences: Experience[] = [
         id: "dow",
         title: "Data Engineer Intern",
         company: "Dow",
-        duration: "Aug 2026 - Present",
+        duration: "Aug 2026 - Dec 2026",
         bullets: [
-            "UAT Workflow Optimization & AI Agent Testing",
+            "Consolidated 49 synthetic incidents into one digest, by grouping alerts and basing breaker thresholds on distinct affected assets",
+            "Reduced manual schema mapping with reviewed name and semantic-embedding suggestions, sending no data on failures",
+            "Analyzed 180 days of data covering 493 failed runs across 302 windows, identifying 4 bursts of 15+ failures from single jobs",
         ],
         urlLink: "https://www.dow.com/",
         themes: ["Data Engineering", "Databricks"],
